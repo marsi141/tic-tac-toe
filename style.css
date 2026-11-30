@@ -1,0 +1,32 @@
+#board{
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    grid-template-rows: repeat(3,100px);
+    background-color: aqua;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+}
+
+
+.cell{
+    background-color: rgb(241, 183, 183);
+    display: flex;
+    width: 100px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.cell:hover{
+
+    background-color: antiquewhite ;
+}
+#clear{
+    display: block;
+    padding:10px 45px;
+   margin-left: 760px;
+   font-size:2em ;
+   cursor: pointer;
+}
