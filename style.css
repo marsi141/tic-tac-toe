@@ -35,7 +35,7 @@ body{
 #clear{
     display: block;
     padding:10px 45px;
-   margin-left: 720px;
+   margin-left: 645px;
    font-size:2em ;
    cursor: pointer;
    border-radius: 15px;
@@ -58,7 +58,7 @@ h1:hover{
     padding:10px 45px;
     font-size: 1.5em;
     border-radius: 15px;
-    margin-left: 715px;
+    margin-left: 645px;
     width: 15%;
     cursor: pointer;
 }
