@@ -1,5 +1,6 @@
 body{
-    background-color: rgb(108, 104, 104);
+    background-color: #151b2b;
+    text-align: center;
 }
 #board{
     display: grid;
@@ -14,34 +15,63 @@ body{
 
 
 .cells{
-    background-color: rgb(255, 255, 255);
+    background-color: #222c42;
     display: flex;
     width: 100px;
     height: 100px;
     justify-content: center;
     align-items: center;
     cursor: pointer;
-    font-size: 2em;
+    font-size: 4em;
+    font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  color: #38bdf8;
+  
 }
-.cell:hover{
+.cells:hover{
 
-    background-color: antiquewhite ;
+    background-color: #334155 ;
 }
 #clear{
     display: block;
     padding:10px 45px;
-   margin-left: 685px;
+   margin-left: 720px;
    font-size:2em ;
    cursor: pointer;
    border-radius: 15px;
-   width: 19%;
+   width: 15%;
    
 }
 
 h1{
-    color: aliceblue;
+    color: #f8fafc;
     text-align: center;
-    font-size: 2.5em;
+    font-size: 3em;
     margin-top: 150px;
 }
+h1:hover{
 
+    color: #a78bfa;
+}
+#again{
+    display: none;
+    padding:10px 45px;
+    font-size: 1.5em;
+    border-radius: 15px;
+    margin-left: 715px;
+    width: 15%;
+    cursor: pointer;
+}
+
+.button{
+    background-color: #a78bfa;
+    color: white;
+}
+.button:hover{
+
+    background-color: #8b5cf6;
+}
+h2{
+     color: #f8fafc;
+     font-size: 2em;
+}
